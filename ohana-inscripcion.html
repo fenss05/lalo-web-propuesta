@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ficha de inscripción · Grupo OHANA · Lalo Associació</title>
+  <meta name="description" content="Ficha de inscripción al grupo de ayuda mutua OHANA de Lalo Associació. Solo unos pocos datos son necesarios; puedes usar un seudónimo.">
+  <meta name="theme-color" content="#ffcdf7">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/estilos.css">
+  <script>document.documentElement.className = "js";</script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <p class="borrador"><strong>Borrador de propuesta.</strong> Esta página es una maqueta en revisión. La web oficial de la asociación es <a href="https://laloassociacio.org/">laloassociacio.org</a>.</p>
+
+  <div class="ayuda-barra">
+    <div class="contenedor">
+      <p>
+        <span class="largo">¿Estás en peligro ahora? </span>Emergencias <a href="tel:112">112</a>
+        <span class="separador" aria-hidden="true">·</span>
+        <span class="largo">Si piensas en el suicidio, </span>Línea <a href="tel:024">024</a>
+      </p>
+      <a class="salir" href="https://www.google.es/" rel="noreferrer" data-salir title="Sale de esta web y abre otra página. Para borrar el rastro, usa una ventana privada o borra el historial.">
+        Salir rápido
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html" aria-label="Lalo Associació, inicio">
+        <span class="marca__lalo">lalo</span><span class="marca__resto">associació</span>
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        Menú
+      </button>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="ohana.html" aria-current="page">Grupo OHANA</a></li>
+          <li><a href="formaciones.html">Formaciones</a></li>
+          <li><a href="exposicion.html">Exposición</a></li>
+          <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="colabora.html">Colabora</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <a class="boton boton--s" href="contacto.html#consulta">Pide apoyo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+<section class="pagina-cabecera">
+  <div class="contenedor estrecho">
+    <p class="antetitulo no-imprimir"><a href="ohana.html" style="text-decoration:none">Grupo OHANA</a></p>
+    <h1>Ficha de inscripción</h1>
+    <p class="entradilla">Te damos la bienvenida. Completa estos datos para reservar tu lugar en el grupo.</p>
+    <ul class="lista mt-2">
+      <li>Los campos con asterisco (<span class="necesario">*</span>) son necesarios para organizar el grupo. El resto son voluntarios y puedes dejarlos en blanco.</li>
+      <li>Puedes usar un seudónimo.</li>
+      <li>No hace falta contar lo que viviste.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="seccion seccion--corta">
+  <div class="contenedor estrecho">
+    <div class="caja-form">
+      <form class="formulario" data-correo="laloassociacio@gmail.com" data-asunto="Inscripción al grupo OHANA" data-panel="#envio-ohana" data-cierre="Enviado desde la ficha de inscripción de la web.">
+
+        <fieldset>
+          <legend>Sobre ti</legend>
+          <div class="campo">
+            <label for="nombre">Nombre y apellido, o seudónimo <span class="necesario">*</span></label>
+            <input type="text" id="nombre" data-etiqueta="Nombre o seudónimo" autocomplete="off" required>
+          </div>
+          <div class="fila">
+            <div class="campo">
+              <label for="edad">Edad <span class="necesario">*</span></label>
+              <input type="number" id="edad" data-etiqueta="Edad" min="18" max="120" inputmode="numeric" required>
+              <p class="campo__ayuda">OHANA es para personas mayores de 18 años.</p>
+            </div>
+            <div class="campo">
+              <label for="nacimiento">Fecha de nacimiento <span class="voluntario">Voluntario</span></label>
+              <input type="date" id="nacimiento" data-etiqueta="Fecha de nacimiento">
+            </div>
+          </div>
+          <label class="casilla">
+            <input type="checkbox" data-etiqueta="Confirmo que tengo 18 años o más" required>
+            <span>Confirmo que tengo 18 años o más. <span class="necesario">*</span></span>
+          </label>
+          <div class="campo">
+            <label for="telefono">Teléfono con WhatsApp <span class="necesario">*</span></label>
+            <input type="tel" id="telefono" data-etiqueta="Teléfono con WhatsApp" autocomplete="off" inputmode="tel" required>
+            <p class="campo__ayuda">Lo usamos solo para organizar el grupo y ponernos en contacto contigo.</p>
+          </div>
+          <div class="fila">
+            <div class="campo">
+              <label for="domicilio">Domicilio <span class="voluntario">Voluntario</span></label>
+              <input type="text" id="domicilio" data-etiqueta="Domicilio" autocomplete="off">
+            </div>
+            <div class="campo">
+              <label for="nacionalidad">Nacionalidad <span class="voluntario">Voluntario</span></label>
+              <input type="text" id="nacionalidad" data-etiqueta="Nacionalidad">
+            </div>
+          </div>
+          <div class="campo">
+            <label for="profesion">Profesión u ocupación <span class="voluntario">Voluntario</span></label>
+            <input type="text" id="profesion" data-etiqueta="Profesión u ocupación">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Para cuidarte durante las actividades</legend>
+          <p class="campo__ayuda">Estos datos de salud son voluntarios. Si prefieres no escribirlos aquí, déjalos en blanco: podrás contárnoslos en persona.</p>
+          <div class="campo">
+            <label for="enfermedad">¿Tienes alguna enfermedad crónica? ¿Cuál? <span class="voluntario">Voluntario</span></label>
+            <input type="text" id="enfermedad" data-etiqueta="Enfermedad crónica" data-salud>
+          </div>
+          <div class="campo">
+            <label for="medicacion">¿Tomas alguna medicación crónica? ¿Cuál? <span class="voluntario">Voluntario</span></label>
+            <input type="text" id="medicacion" data-etiqueta="Medicación crónica" data-salud>
+          </div>
+          <div class="campo">
+            <label for="alergia">¿Tienes alguna alergia? ¿Cuál? <span class="voluntario">Voluntario</span></label>
+            <input type="text" id="alergia" data-etiqueta="Alergias" data-salud>
+          </div>
+          <label class="casilla casilla--caja">
+            <input type="checkbox" data-etiqueta="Consentimiento expreso para tratar los datos de salud indicados" data-consentimiento-salud>
+            <span>Doy mi consentimiento expreso para que la entidad trate los datos de salud que he indicado (enfermedad, medicación y alergias), solo para cuidarme durante las actividades. Puedo retirarlo cuando quiera.</span>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Lo que te trae hasta aquí</legend>
+          <div class="campo">
+            <label for="motivo">¿Qué te motivó a inscribirte? <span class="voluntario">Voluntario</span></label>
+            <textarea id="motivo" data-etiqueta="Qué me motivó a inscribirme"></textarea>
+          </div>
+          <div class="campo">
+            <label for="trabajar">¿Hay alguna emoción o situación en particular que te gustaría trabajar? <span class="voluntario">Voluntario</span></label>
+            <textarea id="trabajar" data-etiqueta="Emoción o situación que me gustaría trabajar" aria-describedby="trabajar-ayuda"></textarea>
+            <p class="campo__ayuda" id="trabajar-ayuda">Por ejemplo: ansiedad, manejo del estrés, duelo, relaciones personales, impulsividad, miedos.</p>
+          </div>
+          <div class="campo">
+            <label for="lograr">¿Qué te gustaría lograr o aprender al terminar las sesiones? <span class="voluntario">Voluntario</span></label>
+            <textarea id="lograr" data-etiqueta="Qué me gustaría lograr o aprender"></textarea>
+          </div>
+          <div class="campo" role="group" aria-labelledby="bienestar-titulo">
+            <span class="campo__titulo" id="bienestar-titulo">Nivel de bienestar emocional, de 1 a 5 <span class="voluntario">Voluntario</span></span>
+            <div class="escala">
+              <label><input type="radio" name="bienestar" value="1 (muy bajo)" data-etiqueta="Bienestar emocional (1 a 5)"><b>1</b>Muy bajo</label>
+              <label><input type="radio" name="bienestar" value="2 (bajo)" data-etiqueta="Bienestar emocional (1 a 5)"><b>2</b>Bajo</label>
+              <label><input type="radio" name="bienestar" value="3 (regular)" data-etiqueta="Bienestar emocional (1 a 5)"><b>3</b>Regular</label>
+              <label><input type="radio" name="bienestar" value="4 (bueno)" data-etiqueta="Bienestar emocional (1 a 5)"><b>4</b>Bueno</label>
+              <label><input type="radio" name="bienestar" value="5 (muy bueno)" data-etiqueta="Bienestar emocional (1 a 5)"><b>5</b>Muy bueno</label>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="enterado">¿Cómo te has enterado de este espacio? <span class="necesario">*</span></label>
+            <input type="text" id="enterado" data-etiqueta="Cómo me he enterado de este espacio" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Confidencialidad</legend>
+          <label class="casilla casilla--caja">
+            <input type="checkbox" data-etiqueta="Entiendo y acepto la confidencialidad del grupo" required>
+            <span>Entiendo que todo lo que se comparte en el grupo es confidencial y me comprometo a respetar la privacidad de las demás personas. Mis datos no se cederán a terceros, salvo ante un riesgo grave para la vida o la integridad de una persona o de un niño o una niña, o si yo lo autorizo expresamente. <span class="necesario">*</span></span>
+          </label>
+        </fieldset>
+
+        <p class="error-form" role="alert" aria-live="assertive"></p>
+
+        <div class="no-imprimir">
+          <div class="aviso aviso--suave">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.500l8 6 8-6"/></svg>
+            <p>Al pulsar «Enviar mi inscripción» se abrirá tu aplicación de correo con la ficha ya redactada, para que la envíes tú a <strong>laloassociacio@gmail.com</strong>. Esta web no guarda ni transmite nada por su cuenta. Si lo prefieres, imprime la ficha y tráela en papel.</p>
+          </div>
+          <div class="botones">
+            <button class="boton" type="submit">Enviar mi inscripción <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <button class="boton boton--linea" type="button" data-imprimir>Imprimir o guardar en PDF</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <div class="envio mt-2 no-imprimir" id="envio-ohana" hidden tabindex="-1">
+      <h2 style="font-size:1.6rem">Tu ficha está lista para enviar</h2>
+      <p>Se ha abierto tu aplicación de correo con este texto. Pulsa «enviar» allí para completar la inscripción. Si no se ha abierto, copia el texto y envíalo a <strong>laloassociacio@gmail.com</strong>.</p>
+      <label class="oculto-visual" for="texto-ohana">Texto de la ficha</label>
+      <textarea id="texto-ohana" readonly></textarea>
+      <div class="botones">
+        <button class="boton boton--oscuro" type="button" data-copiar="#texto-ohana" data-aviso="#copiado-ohana" data-mensaje="Texto copiado. Pégalo en un correo a laloassociacio@gmail.com.">Copiar el texto</button>
+        <a class="boton boton--linea" href="#" data-reabrir>Abrir el correo otra vez</a>
+      </div>
+      <p class="copiado" id="copiado-ohana" role="status" aria-live="polite"></p>
+    </div>
+
+    <p class="nota mt-2 no-imprimir">La firma de la carta de compromiso y confidencialidad se hace en persona, al incorporarte al grupo. Puedes leer los acuerdos en la <a href="ohana.html#acuerdos-titulo">página de OHANA</a> y cómo tratamos tus datos en <a href="privacidad.html">Privacidad</a>.</p>
+  </div>
+</section>
+  </main>
+
+  <section class="franja-ayuda no-imprimir" aria-labelledby="franja-ayuda-titulo">
+    <div class="contenedor">
+      <div>
+        <h2 id="franja-ayuda-titulo">Si ahora mismo lo estás pasando mal</h2>
+        <p>Lalo Associació no es un servicio de emergencias. Si hay peligro inminente, llama al 112. Si piensas en el suicidio, la Línea 024 atiende gratis, las 24 horas, todos los días.</p>
+      </div>
+      <div class="telefonos">
+        <a class="telefono" href="tel:112"><b>112</b><span>Emergencias</span></a>
+        <a class="telefono" href="tel:024"><b>024</b><span>Atención a la conducta suicida</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <a class="marca" href="index.html" aria-label="Lalo Associació, inicio">
+            <span class="marca__lalo">lalo</span><span class="marca__resto">associació</span>
+          </a>
+          <p class="pie__lema">Por Lalo y por todas.</p>
+          <p>Visibilizamos, prevenimos y acompañamos frente a la violencia sexual en la infancia y la adolescencia.</p>
+          <div class="redes">
+            <a href="https://www.instagram.com/laloassociacio/" target="_blank" rel="noopener" aria-label="Instagram de Lalo Associació (se abre en otra pestaña)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/lalo-associacio/" target="_blank" rel="noopener" aria-label="LinkedIn de Lalo Associació (se abre en otra pestaña)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11.25H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-1.95 3.76-1.95 4 0 4.88 2.5 4.88 5.9V21h-4v-5.1c0-1.3-.03-2.9-1.82-2.9-1.82 0-2.1 1.35-2.1 2.8V21h-4.08V9.75Z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/61559214415488" target="_blank" rel="noopener" aria-label="Facebook de Lalo Associació (se abre en otra pestaña)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21v-7.9h2.7l.45-3.2H13.6V7.95c0-.9.3-1.6 1.65-1.6h1.6V3.5c-.3-.04-1.25-.12-2.35-.12-2.4 0-4 1.45-4 4.1v2.42H7.8v3.2h2.7V21h3.1Z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h2>La asociación</h2>
+          <ul>
+            <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+            <li><a href="sobre-nosotros.html#transparencia">Transparencia y estatutos</a></li>
+            <li><a href="exposicion.html">Exposición «Indestructiblemente frágil»</a></li>
+            <li><a href="privacidad.html">Privacidad</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Qué ofrecemos</h2>
+          <ul>
+            <li><a href="ohana.html">Grupo de ayuda mutua OHANA</a></li>
+            <li><a href="ohana-inscripcion.html">Inscripción a OHANA</a></li>
+            <li><a href="formaciones.html">Formación docente</a></li>
+            <li><a href="contacto.html#consulta">Reserva una consulta</a></li>
+            <li><a href="colabora.html">Colabora</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <ul>
+            <li><a href="mailto:laloassociacio@gmail.com">laloassociacio@gmail.com</a></li>
+            <li>C/ Teodora Lamadrid 30, 08022 Barcelona</li>
+            <li><a href="contacto.html">Escríbenos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie__legal">
+        <p>Associació Indestructiblemente Frágil – IF (LALO Associació) · NIF G75348326 · Registre d'Associacions de la Generalitat de Catalunya n.º 76614</p>
+        <p>Esta web no usa cookies ni rastreadores.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/sitio.js" defer></script>
+</body>
+</html>
